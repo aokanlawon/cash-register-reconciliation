@@ -1,0 +1,261 @@
+retailer_id,retailer_name,airport_id,category
+R0001,Retailer 0001,A01,Gifts
+R0002,Retailer 0002,A01,Convenience
+R0003,Retailer 0003,A01,Duty free
+R0004,Retailer 0004,A01,Gifts
+R0005,Retailer 0005,A01,Convenience
+R0006,Retailer 0006,A01,Convenience
+R0007,Retailer 0007,A01,Convenience
+R0008,Retailer 0008,A01,Gifts
+R0009,Retailer 0009,A01,Services
+R0010,Retailer 0010,A01,Food and drink
+R0011,Retailer 0011,A02,Convenience
+R0012,Retailer 0012,A02,Food and drink
+R0013,Retailer 0013,A02,Services
+R0014,Retailer 0014,A02,Services
+R0015,Retailer 0015,A02,Convenience
+R0016,Retailer 0016,A02,Convenience
+R0017,Retailer 0017,A02,Gifts
+R0018,Retailer 0018,A02,Duty free
+R0019,Retailer 0019,A02,Services
+R0020,Retailer 0020,A02,Convenience
+R0021,Retailer 0021,A03,Food and drink
+R0022,Retailer 0022,A03,Convenience
+R0023,Retailer 0023,A03,Convenience
+R0024,Retailer 0024,A03,Gifts
+R0025,Retailer 0025,A03,Gifts
+R0026,Retailer 0026,A03,Food and drink
+R0027,Retailer 0027,A03,Gifts
+R0028,Retailer 0028,A03,Services
+R0029,Retailer 0029,A03,Services
+R0030,Retailer 0030,A03,Gifts
+R0031,Retailer 0031,A04,Food and drink
+R0032,Retailer 0032,A04,Gifts
+R0033,Retailer 0033,A04,Services
+R0034,Retailer 0034,A04,Services
+R0035,Retailer 0035,A04,Gifts
+R0036,Retailer 0036,A04,Gifts
+R0037,Retailer 0037,A04,Services
+R0038,Retailer 0038,A04,Convenience
+R0039,Retailer 0039,A04,Gifts
+R0040,Retailer 0040,A04,Services
+R0041,Retailer 0041,A05,Gifts
+R0042,Retailer 0042,A05,Services
+R0043,Retailer 0043,A05,Services
+R0044,Retailer 0044,A05,Food and drink
+R0045,Retailer 0045,A05,Services
+R0046,Retailer 0046,A05,Duty free
+R0047,Retailer 0047,A05,Duty free
+R0048,Retailer 0048,A05,Food and drink
+R0049,Retailer 0049,A05,Services
+R0050,Retailer 0050,A05,Food and drink
+R0051,Retailer 0051,A06,Services
+R0052,Retailer 0052,A06,Gifts
+R0053,Retailer 0053,A06,Gifts
+R0054,Retailer 0054,A06,Duty free
+R0055,Retailer 0055,A06,Gifts
+R0056,Retailer 0056,A06,Duty free
+R0057,Retailer 0057,A06,Food and drink
+R0058,Retailer 0058,A06,Gifts
+R0059,Retailer 0059,A06,Gifts
+R0060,Retailer 0060,A06,Services
+R0061,Retailer 0061,A07,Convenience
+R0062,Retailer 0062,A07,Services
+R0063,Retailer 0063,A07,Gifts
+R0064,Retailer 0064,A07,Convenience
+R0065,Retailer 0065,A07,Services
+R0066,Retailer 0066,A07,Services
+R0067,Retailer 0067,A07,Gifts
+R0068,Retailer 0068,A07,Gifts
+R0069,Retailer 0069,A07,Gifts
+R0070,Retailer 0070,A07,Duty free
+R0071,Retailer 0071,A08,Convenience
+R0072,Retailer 0072,A08,Convenience
+R0073,Retailer 0073,A08,Food and drink
+R0074,Retailer 0074,A08,Food and drink
+R0075,Retailer 0075,A08,Duty free
+R0076,Retailer 0076,A08,Services
+R0077,Retailer 0077,A08,Gifts
+R0078,Retailer 0078,A08,Services
+R0079,Retailer 0079,A08,Gifts
+R0080,Retailer 0080,A08,Convenience
+R0081,Retailer 0081,A09,Duty free
+R0082,Retailer 0082,A09,Convenience
+R0083,Retailer 0083,A09,Gifts
+R0084,Retailer 0084,A09,Gifts
+R0085,Retailer 0085,A09,Services
+R0086,Retailer 0086,A09,Gifts
+R0087,Retailer 0087,A09,Gifts
+R0088,Retailer 0088,A09,Services
+R0089,Retailer 0089,A09,Food and drink
+R0090,Retailer 0090,A09,Convenience
+R0091,Retailer 0091,A10,Convenience
+R0092,Retailer 0092,A10,Gifts
+R0093,Retailer 0093,A10,Food and drink
+R0094,Retailer 0094,A10,Gifts
+R0095,Retailer 0095,A10,Services
+R0096,Retailer 0096,A10,Convenience
+R0097,Retailer 0097,A10,Gifts
+R0098,Retailer 0098,A10,Duty free
+R0099,Retailer 0099,A10,Gifts
+R0100,Retailer 0100,A10,Gifts
+R0101,Retailer 0101,A11,Food and drink
+R0102,Retailer 0102,A11,Convenience
+R0103,Retailer 0103,A11,Gifts
+R0104,Retailer 0104,A11,Convenience
+R0105,Retailer 0105,A11,Food and drink
+R0106,Retailer 0106,A11,Duty free
+R0107,Retailer 0107,A11,Gifts
+R0108,Retailer 0108,A11,Duty free
+R0109,Retailer 0109,A11,Gifts
+R0110,Retailer 0110,A11,Food and drink
+R0111,Retailer 0111,A12,Food and drink
+R0112,Retailer 0112,A12,Food and drink
+R0113,Retailer 0113,A12,Gifts
+R0114,Retailer 0114,A12,Services
+R0115,Retailer 0115,A12,Services
+R0116,Retailer 0116,A12,Food and drink
+R0117,Retailer 0117,A12,Services
+R0118,Retailer 0118,A12,Duty free
+R0119,Retailer 0119,A12,Duty free
+R0120,Retailer 0120,A12,Food and drink
+R0121,Retailer 0121,A13,Services
+R0122,Retailer 0122,A13,Food and drink
+R0123,Retailer 0123,A13,Services
+R0124,Retailer 0124,A13,Convenience
+R0125,Retailer 0125,A13,Convenience
+R0126,Retailer 0126,A13,Duty free
+R0127,Retailer 0127,A13,Food and drink
+R0128,Retailer 0128,A13,Convenience
+R0129,Retailer 0129,A13,Services
+R0130,Retailer 0130,A13,Services
+R0131,Retailer 0131,A14,Gifts
+R0132,Retailer 0132,A14,Duty free
+R0133,Retailer 0133,A14,Services
+R0134,Retailer 0134,A14,Duty free
+R0135,Retailer 0135,A14,Gifts
+R0136,Retailer 0136,A14,Services
+R0137,Retailer 0137,A14,Duty free
+R0138,Retailer 0138,A14,Services
+R0139,Retailer 0139,A14,Services
+R0140,Retailer 0140,A14,Convenience
+R0141,Retailer 0141,A15,Food and drink
+R0142,Retailer 0142,A15,Gifts
+R0143,Retailer 0143,A15,Duty free
+R0144,Retailer 0144,A15,Duty free
+R0145,Retailer 0145,A15,Services
+R0146,Retailer 0146,A15,Convenience
+R0147,Retailer 0147,A15,Services
+R0148,Retailer 0148,A15,Gifts
+R0149,Retailer 0149,A15,Gifts
+R0150,Retailer 0150,A15,Duty free
+R0151,Retailer 0151,A16,Services
+R0152,Retailer 0152,A16,Duty free
+R0153,Retailer 0153,A16,Gifts
+R0154,Retailer 0154,A16,Food and drink
+R0155,Retailer 0155,A16,Food and drink
+R0156,Retailer 0156,A16,Gifts
+R0157,Retailer 0157,A16,Food and drink
+R0158,Retailer 0158,A16,Food and drink
+R0159,Retailer 0159,A16,Convenience
+R0160,Retailer 0160,A16,Convenience
+R0161,Retailer 0161,A17,Food and drink
+R0162,Retailer 0162,A17,Food and drink
+R0163,Retailer 0163,A17,Services
+R0164,Retailer 0164,A17,Gifts
+R0165,Retailer 0165,A17,Convenience
+R0166,Retailer 0166,A17,Convenience
+R0167,Retailer 0167,A17,Gifts
+R0168,Retailer 0168,A17,Convenience
+R0169,Retailer 0169,A17,Food and drink
+R0170,Retailer 0170,A17,Gifts
+R0171,Retailer 0171,A18,Gifts
+R0172,Retailer 0172,A18,Services
+R0173,Retailer 0173,A18,Services
+R0174,Retailer 0174,A18,Duty free
+R0175,Retailer 0175,A18,Duty free
+R0176,Retailer 0176,A18,Services
+R0177,Retailer 0177,A18,Services
+R0178,Retailer 0178,A18,Duty free
+R0179,Retailer 0179,A18,Gifts
+R0180,Retailer 0180,A18,Services
+R0181,Retailer 0181,A19,Convenience
+R0182,Retailer 0182,A19,Gifts
+R0183,Retailer 0183,A19,Services
+R0184,Retailer 0184,A19,Duty free
+R0185,Retailer 0185,A19,Food and drink
+R0186,Retailer 0186,A19,Services
+R0187,Retailer 0187,A19,Gifts
+R0188,Retailer 0188,A19,Food and drink
+R0189,Retailer 0189,A19,Duty free
+R0190,Retailer 0190,A19,Duty free
+R0191,Retailer 0191,A20,Food and drink
+R0192,Retailer 0192,A20,Services
+R0193,Retailer 0193,A20,Food and drink
+R0194,Retailer 0194,A20,Gifts
+R0195,Retailer 0195,A20,Duty free
+R0196,Retailer 0196,A20,Gifts
+R0197,Retailer 0197,A20,Food and drink
+R0198,Retailer 0198,A20,Duty free
+R0199,Retailer 0199,A20,Services
+R0200,Retailer 0200,A20,Duty free
+R0201,Retailer 0201,A21,Services
+R0202,Retailer 0202,A21,Duty free
+R0203,Retailer 0203,A21,Duty free
+R0204,Retailer 0204,A21,Duty free
+R0205,Retailer 0205,A21,Gifts
+R0206,Retailer 0206,A21,Convenience
+R0207,Retailer 0207,A21,Gifts
+R0208,Retailer 0208,A21,Services
+R0209,Retailer 0209,A21,Gifts
+R0210,Retailer 0210,A21,Food and drink
+R0211,Retailer 0211,A22,Gifts
+R0212,Retailer 0212,A22,Convenience
+R0213,Retailer 0213,A22,Duty free
+R0214,Retailer 0214,A22,Convenience
+R0215,Retailer 0215,A22,Duty free
+R0216,Retailer 0216,A22,Convenience
+R0217,Retailer 0217,A22,Gifts
+R0218,Retailer 0218,A22,Gifts
+R0219,Retailer 0219,A22,Gifts
+R0220,Retailer 0220,A22,Convenience
+R0221,Retailer 0221,A23,Gifts
+R0222,Retailer 0222,A23,Duty free
+R0223,Retailer 0223,A23,Convenience
+R0224,Retailer 0224,A23,Services
+R0225,Retailer 0225,A23,Gifts
+R0226,Retailer 0226,A23,Gifts
+R0227,Retailer 0227,A23,Food and drink
+R0228,Retailer 0228,A23,Services
+R0229,Retailer 0229,A23,Services
+R0230,Retailer 0230,A23,Convenience
+R0231,Retailer 0231,A24,Food and drink
+R0232,Retailer 0232,A24,Duty free
+R0233,Retailer 0233,A24,Duty free
+R0234,Retailer 0234,A24,Food and drink
+R0235,Retailer 0235,A24,Food and drink
+R0236,Retailer 0236,A24,Gifts
+R0237,Retailer 0237,A24,Convenience
+R0238,Retailer 0238,A24,Gifts
+R0239,Retailer 0239,A24,Services
+R0240,Retailer 0240,A24,Duty free
+R0241,Retailer 0241,A25,Food and drink
+R0242,Retailer 0242,A25,Convenience
+R0243,Retailer 0243,A25,Duty free
+R0244,Retailer 0244,A25,Convenience
+R0245,Retailer 0245,A25,Services
+R0246,Retailer 0246,A25,Services
+R0247,Retailer 0247,A25,Services
+R0248,Retailer 0248,A25,Duty free
+R0249,Retailer 0249,A25,Food and drink
+R0250,Retailer 0250,A25,Services
+R0251,Retailer 0251,A26,Convenience
+R0252,Retailer 0252,A26,Services
+R0253,Retailer 0253,A26,Services
+R0254,Retailer 0254,A26,Duty free
+R0255,Retailer 0255,A26,Services
+R0256,Retailer 0256,A26,Convenience
+R0257,Retailer 0257,A26,Services
+R0258,Retailer 0258,A26,Convenience
+R0259,Retailer 0259,A26,Services
+R0260,Retailer 0260,A26,Duty free
