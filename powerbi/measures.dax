@@ -1,0 +1,25 @@
+-- Paste each measure into Power BI: Modeling > New measure.
+Net sales = SUM ( fact_reconciliation[net_sales] )
+
+Expected fee = SUM ( fact_reconciliation[expected_fee] )
+
+Collected = SUM ( fact_reconciliation[collected] )
+
+Still owed =
+SUMX ( FILTER ( fact_reconciliation, fact_reconciliation[difference] > 1 ), fact_reconciliation[difference] )
+
+To refund =
+SUMX ( FILTER ( fact_reconciliation, fact_reconciliation[difference] < -1 ), - fact_reconciliation[difference] )
+
+Collection rate =
+-- Caps each account, so one overpayment cannot hide another retailer's debt.
+DIVIDE (
+    SUMX ( fact_reconciliation, MIN ( fact_reconciliation[collected], fact_reconciliation[expected_fee] ) ),
+    [Expected fee]
+)
+
+Accounts = COUNTROWS ( fact_reconciliation )
+
+Late accounts = CALCULATE ( [Accounts], fact_reconciliation[paid_late] = 1 )
+
+Accounts to chase = CALCULATE ( [Accounts], fact_reconciliation[difference] > 1 )
